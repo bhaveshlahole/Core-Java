@@ -10,7 +10,7 @@ public class ThrowKeyword1 {
         }
         catch(Exception e)
         {
-            System.out.println(e);
+            System.err.println(e);
         }
     }
 }
