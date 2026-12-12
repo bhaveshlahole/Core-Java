@@ -21,7 +21,7 @@ public class ExceptionInThread {
         t2.start();
 
         System.out.println("Exception in Main Thread : " + 10/0);
-        System.out.println("Main Thread Ended");
+        System.out.println("Main Thread Ended.");
 
     }
 }
