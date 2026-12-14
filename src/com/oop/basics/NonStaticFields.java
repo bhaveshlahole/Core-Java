@@ -1,11 +1,20 @@
 package com.oop.basics;
 
+import java.util.Scanner;
+
 public class NonStaticFields {
     public static void main(String[] args) {
         EmployeeDetail obj = new EmployeeDetail();
-        int id = Integer.parseInt(IO.readln("Entre the id "));
-        String name = IO.readln("Enter Your Name : ");
-        double sal = Double.parseDouble(IO.readln("Enter Salary :"));
+        Scanner sc = new Scanner(System.in);
+        System.out.println( "Entre the id ");
+        int id = sc.nextInt();
+        sc.nextLine();
+        System.out.println( "Enter Your Name :  ");
+        String name = sc.nextLine();
+
+        System.out.println( "Enter Salary :");
+        double sal = sc.nextDouble();
+
         obj.setEmpDetail(id,name,sal);
         obj.setEmpGrade();
         System.out.println(obj.getEmpData());
@@ -52,6 +61,6 @@ class EmployeeDetail
 
     String getEmpData()
     {
-        return "[Employee id :" +empId +", Employee Name : " + empName + ", Employee Salary :"+ empSalary + ",Employee Grade "+empGrade + "]";
+        return "[Employee id :" +empId +", Employee Name : " + empName + ", Employee Salary :"+ empSalary + ",Employee Grade "+empGrade + "].";
     }
 }
