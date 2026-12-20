@@ -6,10 +6,9 @@ public class ParameterLessConstructor {
         System.out.println("Program Completed.");
     }
 }
-class Pmlc
-{
-    public Pmlc()
-    {
+
+class Pmlc {
+    public Pmlc() {
         System.out.println("Parameter Less Constructor");
         return;
     }

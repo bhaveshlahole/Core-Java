@@ -5,26 +5,23 @@ public class ClassAndObject {
         Student obj = new Student();
         obj.name = "Raj";
         obj.id = 101;
-            obj.talk();
-            obj.exam();
+        obj.talk();
+        obj.exam();
     }
 
 }
 
-class Student
-{
+class Student {
     String name;
     int id;
 
-    void talk()
-    {
+    void talk() {
 
         System.out.println(name + " can Talk ");
-        System.out.println(name + " can Talk and having id: "+ id);
+        System.out.println(name + " can Talk and having id: " + id);
     }
 
-    void exam()
-    {
-        System.out.println(name + " having id as : "+ id + " has exam Today");
+    void exam() {
+        System.out.println(name + " having id as : " + id + " has exam Today");
     }
 }
