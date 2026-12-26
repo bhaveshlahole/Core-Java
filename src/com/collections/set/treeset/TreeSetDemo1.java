@@ -1,4 +1,5 @@
 package com.collections.set.treeset;
+import java.util.Iterator;
 import java.util.TreeSet;
 
 public class TreeSetDemo1 {
@@ -13,6 +14,13 @@ public class TreeSetDemo1 {
         ts1.add(2);
 
         //Printing TreeSet Objects
+
         System.out.println(ts1);
+
+        // Printing in Descending Order
+
+        Iterator<Object> descIter = ts1.descendingIterator();
+        descIter.forEachRemaining(System.out :: println);
+
     }
 }
