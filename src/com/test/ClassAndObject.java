@@ -14,9 +14,10 @@ class Demo
         this.name = name;
     }
 }
+
+
 public class ClassAndObject {
     public static void main(String[] args) {
-
 
         Demo obj = new Demo(1001,"Ravi");
 
