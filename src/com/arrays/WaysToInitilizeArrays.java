@@ -35,7 +35,7 @@ public class WaysToInitilizeArrays {
 
 		int[] arr3 = {1000,2000,3000};
         System.out.println(Arrays.toString(arr3));
-        System.out.println("Completed");
+        System.out.println("Completed.");
 
 	}
 
